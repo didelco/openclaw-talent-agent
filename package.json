@@ -1,0 +1,34 @@
+{
+  "name": "openclaw-talent-agent",
+  "version": "1.0.0",
+  "description": "Agente de adquisición de talento via GitHub API - formato talent-board",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "openclaw-talent": "bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "talent",
+    "github",
+    "recruiting",
+    "talent-board",
+    "sourcing"
+  ],
+  "author": "openClawTalent",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "yaml": "^2.4.0"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "README.md"
+  ]
+}

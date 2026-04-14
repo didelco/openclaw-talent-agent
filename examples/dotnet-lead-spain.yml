@@ -1,0 +1,29 @@
+id: dotnet-lead-spain
+role: Lead Developer .NET
+seniority: lead
+
+locations:
+  - spain
+  - mexico
+  - argentina
+  - colombia
+  - chile
+  - brazil
+  - peru
+  - portugal
+
+languages:
+  - csharp
+  - fsharp
+
+must_have:
+  - C#
+  - .NET
+  - Architecture
+  - Leadership
+
+nice_to_have:
+  - Kubernetes
+  - Docker
+  - Azure
+  - Event-Sourcing
